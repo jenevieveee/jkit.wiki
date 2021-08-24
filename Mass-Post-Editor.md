@@ -23,4 +23,6 @@ Like with tags, the selections are not cleared between selections.
 
 The enhanced selectors only apply to the current page. Additional posts on other pages are not selected for editing.
 
+Inspired in part by [Simba the Pup](https://bdsmlr.zendesk.com/hc/en-us/community/posts/360009962759-Improving-mass-editor)
+
 Since: v0.3
