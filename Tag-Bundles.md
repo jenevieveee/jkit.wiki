@@ -7,3 +7,5 @@ You add tag bundles on the tags options page as a comma-separated list, and give
 For example, if you reblog a lot of lesbian material, you may commonly use "lesbian, sapphic, wlw" all on the same post. Or if you like rope bondage, "bondage, rope, bdsm, sub" might be a common tag set. You can save these groups of tags, you with 3 clicks, the group of tags is added to you post.
 
 Each Bundle becomes its own sub-item under the "Tag Bundles" menu option after you add the bundle.
+
+Since: v0.1
