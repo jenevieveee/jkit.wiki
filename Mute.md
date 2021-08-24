@@ -17,3 +17,5 @@ ads will just pile up one right after another.
 
 ## Bugs
 If the last post before your inline activity feed was muted, the activity icon on that post may be out of place.
+
+Since: v0.2
