@@ -18,4 +18,7 @@ ads will just pile up one right after another.
 ## Bugs
 If the last post before your inline activity feed was muted, the activity icon on that post may be out of place.
 
+## Other
+Inspired in part by [bralphamaster](https://bdsmlr.zendesk.com/hc/en-us/community/posts/360009575420-Option-of-seeing-less-from-a-blog-on-the-dashboard-), [FckMe2daddy](https://bdsmlr.zendesk.com/hc/en-us/community/posts/360003255459-Hide-individual-posts-without-blocking-blog-), [unusual.fantasies](https://bdsmlr.zendesk.com/hc/en-us/community/posts/360003321419-Dashboard-feed-control-Show-or-hide-posts-from-blogs-you-are-following), [pussygalore](https://bdsmlr.zendesk.com/hc/en-us/community/posts/360003376060-Mute-a-blog), and several others who contributed to those threads.
+
 Since: v0.2
