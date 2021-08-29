@@ -1,5 +1,7 @@
 # Search Syntax
 
+_This page describes a feature planned for a future release of BDSMLR. These features are targeted to the v0.3 release._
+
 The search syntax tweak allows you to enter searches from the dash or the /search page using common boolean operators.
 
 For example
