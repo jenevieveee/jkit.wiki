@@ -1,5 +1,7 @@
 # Mass Post Editor Tweaks
 
+_This page describes a feature planned for a future release of BDSMLR. These features are targeted to the v0.3 release._
+
 The Mass Post Editor (mpe) tweaks add better selectors to the mpe page. There are three new selectors.
 
 ## Select/Unselect All
